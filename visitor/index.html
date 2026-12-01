@@ -1,49 +1,66 @@
 
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Smart Queue - Visiteur</title>
+    <title>Gestion des Files d'Attente</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
+    <!-- HEADER -->
     <header>
         <h1>Smart Queue</h1>
         <p>Bienvenue dans notre système de gestion des files d'attente</p>
     </header>
-
+    <!-- CONTENU PRINCIPAL -->
     <main>
-
         <h2>Choisissez votre service</h2>
-
-        <select id="service">
-            <option value="">-- Sélectionner un service --</option>
-            <option value="A">Information</option>
-            <option value="B">Paiement</option>
-            <option value="C">Inscription</option>
-        </select>
-
-        <button id="ticketButton">
+        <div class="services">
+            <div class="service" onclick="selectService('A', this)">
+                <h3>Information</h3>
+                <p>Renseignements généraux</p>
+            </div>
+            <div class="service" onclick="selectService('B', this)">
+                <h3>Paiement</h3>
+                <p>Services de paiement</p>
+            </div>
+            <div class="service" onclick="selectService('C', this)">
+                <h3>Inscription</h3>
+                <p>Inscription et dossiers</p>
+            </div>
+        </div>
+        <button id="ticketButton" onclick="generateTicket()" disabled>
             Obtenir un ticket
         </button>
-
-        <section id="ticketArea">
+        <!-- TICKET -->
+        <div class="ticket">
             <h2>Votre ticket</h2>
-            <p id="ticketNumber">Aucun ticket pour le moment</p>
-        </section>
-
-        <section>
+            <p id="ticketNumber">---</p>
+            <p id="serviceName">Aucun service sélectionné</p>
+            <p>Statut : <span id="status">En attente</span></p>
+        </div
+        <!-- INFORMATIONS -->
+        <div class="information">
             <h2>Informations sur la file</h2>
-            <p>Personnes en attente : <span id="waitingCount">0</span></p>
-            <p>Ticket actuellement appelé : <span id="currentTicket">Aucun</span></p>
-        </section>
-
+            <div class="info-box">
+                <div>
+                    <p>Personnes en attente</p>
+                    <h3 id="waitingCount">0</h3>
+                </div>
+                <div>
+                    <p>Ticket actuellement appelé</p>
+                    <h3 id="currentTicket">---</h3>
+                </div>
+            </div>
+        </div>
     </main>
-
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Smart Queue - Tous droits réservés</p>
+    </footer>
     <script src="script.js"></script>
-
 </body>
 </html>
+
+
