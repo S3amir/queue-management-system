@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Queue - Visiteur</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Smart Queue</h1>
+        <p>Bienvenue dans notre système de gestion des files d'attente</p>
+    </header>
+
+    <main>
+
+        <h2>Choisissez votre service</h2>
+
+        <select id="service">
+            <option value="">-- Sélectionner un service --</option>
+            <option value="A">Information</option>
+            <option value="B">Paiement</option>
+            <option value="C">Inscription</option>
+        </select>
+
+        <button id="ticketButton">
+            Obtenir un ticket
+        </button>
+
+        <section id="ticketArea">
+            <h2>Votre ticket</h2>
+            <p id="ticketNumber">Aucun ticket pour le moment</p>
+        </section>
+
+        <section>
+            <h2>Informations sur la file</h2>
+            <p>Personnes en attente : <span id="waitingCount">0</span></p>
+            <p>Ticket actuellement appelé : <span id="currentTicket">Aucun</span></p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
